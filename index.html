@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Spice Garden | Authentic Nepali Cuisine</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================
+       NAVIGATION
+  ============================= -->
+  <nav class="navbar">
+    <div class="navbar__logo">Spice<span class="navbar__logo-italic">Garden</span></div>
+
+    <ul class="navbar__links">
+      <li><a href="#about" class="navbar__link">About</a></li>
+      <li><a href="#menu" class="navbar__link">Menu</a></li>
+      <li><a href="#specials" class="navbar__link">Specials</a></li>
+      <li><a href="#contact" class="navbar__link">Contact</a></li>
+    </ul>
+
+    <button class="navbar__reserve-btn" id="reserveBtn">Reserve</button>
+
+    <div class="navbar__hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+
+  <!-- ============================
+       HERO SECTION
+  ============================= -->
+  <section class="hero" id="home">
+    <div class="hero__bg-glow"></div>
+    <div class="hero__bg-grid"></div>
+
+    <div class="hero__content">
+      <div class="hero__tag">Est. 2008 · Kathmandu, Nepal</div>
+      <h1 class="hero__title">Taste the <em class="hero__title-em">Soul</em> of Nepal</h1>
+      <p class="hero__subtitle">
+        Authentic flavors crafted with generations of tradition.<br/>
+        Where every dish tells a story of the Himalayas.
+      </p>
+      <div class="hero__btns">
+        <a href="#menu" class="btn btn--primary">Explore Menu</a>
+        <a href="#contact" class="btn btn--outline">Book a Table</a>
+      </div>
+    </div>
+
+    <div class="hero__scroll-hint">
+      <div class="hero__scroll-line"></div>
+      <span class="hero__scroll-text">Scroll</span>
+    </div>
+  </section>
+
+
+  <!-- ============================
+       ABOUT SECTION
+  ============================= -->
+  <section class="about" id="about">
+
+    <div class="about__image-wrapper">
+      <div class="about__image-box">🍛</div>
+      <div class="about__badge">
+        <strong class="about__badge-number">15+</strong>
+        <span class="about__badge-label">Years of Excellence</span>
+      </div>
+    </div>
+
+    <div class="about__text">
+      <p class="section-label">Our Story</p>
+      <h2 class="section-title">Rooted in Tradition,<br/>Crafted with Passion</h2>
+      <div class="divider"></div>
+      <p class="about__para">
+        Spice Garden was born from a love of authentic Nepali cuisine passed down through generations.
+        Every recipe we serve carries the warmth of a family kitchen and the rich heritage of the Himalayas.
+      </p>
+      <p class="about__para">
+        Our chefs source the finest local spices and fresh ingredients daily, ensuring each plate
+        delivers an unforgettable experience — whether you're tasting dal bhat for the first time or the hundredth.
+      </p>
+      <div class="about__stats">
+        <div class="about__stat">
+          <strong class="about__stat-number">50+</strong>
+          <span class="about__stat-label">Menu Items</span>
+        </div>
+        <div class="about__stat">
+          <strong class="about__stat-number">200+</strong>
+          <span class="about__stat-label">Happy Guests Daily</span>
+        </div>
+        <div class="about__stat">
+          <strong class="about__stat-number">4.9★</strong>
+          <span class="about__stat-label">Rating</span>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- ============================
+       MENU SECTION
+  ============================= -->
+  <section class="menu" id="menu">
+
+    <div class="menu__header">
+      <p class="section-label">What We Serve</p>
+      <h2 class="section-title">Our Menu</h2>
+      <div class="divider divider--center"></div>
+    </div>
+
+    <div class="menu__tabs">
+      <button class="menu__tab menu__tab--active" data-filter="all">All</button>
+      <button class="menu__tab" data-filter="main">Main Course</button>
+      <button class="menu__tab" data-filter="appetizer">Appetizers</button>
+      <button class="menu__tab" data-filter="dessert">Desserts</button>
+    </div>
+
+    <div class="menu__grid" id="menuGrid">
+
+      <div class="menu-card" data-category="main">
+        <div class="menu-card__emoji">🍛</div>
+        <div class="menu-card__info">
+          <h3 class="menu-card__name">Dal Bhat Tarkari <span class="menu-card__spicy-badge">Spicy</span></h3>
+          <p class="menu-card__desc">Traditional lentil soup with steamed rice, seasonal vegetables and pickles.</p>
+          <span class="menu-card__price">NPR 350</span>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="main">
+        <div class="menu-card__emoji">🥘</div>
+        <div class="menu-card__info">
+          <h3 class="menu-card__name">Chicken Curry</h3>
+          <p class="menu-card__desc">Slow-cooked chicken in aromatic Himalayan spices, served with basmati rice.</p>
+          <span class="menu-card__price">NPR 550</span>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="appetizer">
+        <div class="menu-card__emoji">🥟</div>
+        <div class="menu-card__info">
+          <h3 class="menu-card__name">Buff Momo <span class="menu-card__spicy-badge">Spicy</span></h3>
+          <p class="menu-card__desc">Steamed dumplings filled with spiced buffalo meat, served with tomato achar.</p>
+          <span class="menu-card__price">NPR 280</span>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="appetizer">
+        <div class="menu-card__emoji">🍢</div>
+        <div class="menu-card__info">
+          <h3 class="menu-card__name">Sekuwa</h3>
+          <p class="menu-card__desc">Grilled marinated meat skewers — a beloved Nepali street food, elevated.</p>
+          <span class="menu-card__price">NPR 420</span>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="main">
+        <div class="menu-card__emoji">🫕</div>
+        <div class="menu-card__info">
+          <h3 class="menu-card__name">Thakali Set</h3>
+          <p class="menu-card__desc">Premium Thakali-style meal with ghee rice, lamb, spinach, and five pickles.</p>
+          <span class="menu-card__price">NPR 750</span>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="dessert">
+        <div class="menu-card__emoji">🍮</div>
+        <div class="menu-card__info">
+          <h3 class="menu-card__name">Kheer</h3>
+          <p class="menu-card__desc">Creamy rice pudding slow-cooked with cardamom, saffron, and dry fruits.</p>
+          <span class="menu-card__price">NPR 180</span>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="dessert">
+        <div class="menu-card__emoji">🍵</div>
+        <div class="menu-card__info">
+          <h3 class="menu-card__name">Masala Chai</h3>
+          <p class="menu-card__desc">Spiced milk tea brewed with ginger, cardamom, and cinnamon.</p>
+          <span class="menu-card__price">NPR 120</span>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="appetizer">
+        <div class="menu-card__emoji">🥗</div>
+        <div class="menu-card__info">
+          <h3 class="menu-card__name">Aloo Sadeko</h3>
+          <p class="menu-card__desc">Tangy spiced potato salad with sesame, green onion, and fresh lemon.</p>
+          <span class="menu-card__price">NPR 200</span>
+        </div>
+      </div>
+
+      <div class="menu-card" data-category="main">
+        <div class="menu-card__emoji">🐟</div>
+        <div class="menu-card__info">
+          <h3 class="menu-card__name">Fish Curry <span class="menu-card__spicy-badge">Spicy</span></h3>
+          <p class="menu-card__desc">Fresh river fish in bold tomato-based curry with fenugreek and mustard oil.</p>
+          <span class="menu-card__price">NPR 620</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================
+       SPECIALS SECTION
+  ============================= -->
+  <section class="specials" id="specials">
+    <p class="section-label">Today's Highlights</p>
+    <h2 class="section-title">Chef's Specials</h2>
+    <div class="divider divider--center"></div>
+
+    <div class="specials__grid">
+
+      <div class="special-card">
+        <div class="special-card__icon">🌄</div>
+        <h3 class="special-card__name">Himalayan Breakfast</h3>
+        <p class="special-card__desc">Start your morning with sel roti, dhido, and fresh butter tea — a taste of the mountains.</p>
+        <div class="special-card__price">NPR 450</div>
+      </div>
+
+      <div class="special-card">
+        <div class="special-card__icon">🔥</div>
+        <h3 class="special-card__name">Weekend Feast</h3>
+        <p class="special-card__desc">A 6-course Newari feast for two — featuring choila, bara, kwati, and more delicacies.</p>
+        <div class="special-card__price">NPR 1,800</div>
+      </div>
+
+      <div class="special-card">
+        <div class="special-card__icon">🌿</div>
+        <h3 class="special-card__name">Vegetarian Thali</h3>
+        <p class="special-card__desc">A wholesome spread of seasonal vegetables, lentils, rice, and house-made pickles.</p>
+        <div class="special-card__price">NPR 520</div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================
+       CONTACT SECTION
+  ============================= -->
+  <section class="contact" id="contact">
+
+    <div class="contact__info">
+      <p class="section-label">Find Us</p>
+      <h2 class="section-title">Visit &amp; Reserve</h2>
+      <div class="divider"></div>
+
+      <div class="contact__details">
+
+        <div class="contact-item">
+          <div class="contact-item__icon">📍</div>
+          <div class="contact-item__text">
+            <strong class="contact-item__label">Location</strong>
+            <span class="contact-item__value">Thamel, Kathmandu, Nepal</span>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item__icon">🕐</div>
+          <div class="contact-item__text">
+            <strong class="contact-item__label">Hours</strong>
+            <span class="contact-item__value">Daily · 10:00 AM – 10:00 PM</span>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item__icon">📞</div>
+          <div class="contact-item__text">
+            <strong class="contact-item__label">Reservations</strong>
+            <span class="contact-item__value">+977 01-4XXXXXX</span>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item__icon">✉️</div>
+          <div class="contact-item__text">
+            <strong class="contact-item__label">Email</strong>
+            <span class="contact-item__value">hello@spicegarden.com.np</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="contact__form-wrapper">
+      <p class="section-label">Send a Message</p>
+      <h2 class="section-title contact__form-title">Book a Table</h2>
+      <div class="divider"></div>
+
+      <form class="contact-form" id="contactForm">
+        <div class="contact-form__row">
+          <input class="contact-form__input" type="text" placeholder="Your Name" required />
+          <input class="contact-form__input" type="email" placeholder="Your Email" required />
+        </div>
+        <input class="contact-form__input" type="text" placeholder="Phone Number" />
+        <input class="contact-form__input" type="text" placeholder="Preferred Date & Time" />
+        <textarea class="contact-form__textarea" placeholder="Number of guests or special requests..."></textarea>
+        <button class="contact-form__submit btn btn--primary" type="submit">Send Reservation</button>
+      </form>
+    </div>
+
+  </section>
+
+
+  <!-- ============================
+       FOOTER
+  ============================= -->
+  <footer class="footer">
+    <div class="footer__logo">SpiceGarden</div>
+    <p class="footer__copy">© 2024 Spice Garden. All rights reserved.</p>
+    <nav class="footer__links">
+      <a href="#home" class="footer__link">Home</a>
+      <a href="#about" class="footer__link">About</a>
+      <a href="#menu" class="footer__link">Menu</a>
+      <a href="#contact" class="footer__link">Contact</a>
+    </nav>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
